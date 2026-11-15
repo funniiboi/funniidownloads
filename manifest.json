@@ -287,6 +287,49 @@
         }
       }
     },
+    "funniiCrush": {
+      "displayName": "funniiCrush",
+      "description": "Bitcrusher and Sample-Rate Reducer",
+      "category": "Release",
+      "formats": {
+        "mac": [
+          "vst3",
+          "au",
+          "clap",
+          "standalone"
+        ],
+        "windows": [
+          "vst3",
+          "clap",
+          "standalone"
+        ],
+        "linux": [
+          "vst3",
+          "clap",
+          "standalone"
+        ]
+      },
+      "preview": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush.png",
+      "content": {
+        "mac": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-mac.zip",
+          "sha256": "06a61b2e80449253475f3d5a4d2db31f791aa45fa12a7391314bd8aa0fe7f8e2"
+        },
+        "windows": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-windows.zip",
+          "sha256": "3928fa5d402adb8ea01e6c14349e07136e6a03e9fffee73f0341891b261a49d3"
+        },
+        "linux": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-linux.zip",
+          "sha256": "453b46fbc75dc1bc885b16da97acfa37aa8a76ad15990990482da0c77280c115"
+        }
+      },
+      "release": {
+        "version": "0.61",
+        "date": "2026-11-14",
+        "notes": "New: a bitcrusher that lowers the sample rate and bit depth, with a wavefolder, stereo widening and tone controls."
+      }
+    },
     "funniiDoubler": {
       "displayName": "funniiDoubler",
       "description": "Vocal and Instrument Doubler",
@@ -742,15 +785,15 @@
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "e7985f9c7d1ab89529a71fe444aed35f2e0f3d6ee61e3d5066a5b30bf1a17431"
+      "sha256": "48b5438259159525a5a12d12e6e9941356f8086636144b1468e4d0c2eba4c23d"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",
-      "sha256": "77bac7b32d18a748b995258883e4f9f03bf443add2296e818fabc2b4d469d956"
+      "sha256": "88818dda982feb4beb3bd67e1b2a12923942c9a22ddfccc77a71b587a261bcbf"
     },
     "mac": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-mac.zip",
-      "sha256": "9ff72f50bfb87deb7a0f8764c07920b70cbb3f4abc70fba2ad7dc16f12315af0"
+      "sha256": "ff31fcc6b03918db2d0c09f89a5a2802fa8e1a0f81fea61982bf682fe8082299"
     }
   }
 }

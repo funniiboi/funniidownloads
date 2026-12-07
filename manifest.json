@@ -31,7 +31,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-windows.zip",
-          "sha256": "360fa8849ece8c0950073b20db3a76875b44f2a3db2fffef117e19884ca48dab"
+          "sha256": "7eaf215b0ff167cf9c7dbbb164af2d96c5c83dd29f28309a9e9ddf2333ca0eb2"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-linux.zip",
@@ -39,9 +39,9 @@
         }
       },
       "release": {
-        "version": "0.116",
-        "date": "2026-11-09",
-        "notes": "Fixed a crash in FL Studio on Windows when deleting or replacing the plugin"
+        "version": "0.117",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiKey": {
@@ -74,7 +74,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiKey-windows.zip",
-          "sha256": "f80150039a1f1070412e0cfa9ca96c9e50e8fdfbe736f91997a38fbe3b0ea6e5"
+          "sha256": "5960f505ed5b2ae73d625ec0eb1414d891bf24ca2d75f45e3fd618ff606bfb0e"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiKey-linux.zip",
@@ -82,9 +82,9 @@
         }
       },
       "release": {
-        "version": "0.73",
-        "date": "2026-11-09",
-        "notes": "Fixed a crash in FL Studio on Windows when deleting or replacing the plugin"
+        "version": "0.74",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiGlue": {
@@ -117,12 +117,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiGlue-windows.zip",
-          "sha256": "0ca71274493ae2e7a5c2eee396891381e66d30766146660d42e3bd30ed5ab92a"
+          "sha256": "56010b6b77b6b411af07d5cdf4ece7f3b9708752ef3fd7d0daed475e066d9104"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiGlue-linux.zip",
           "sha256": "eeb0c2b21746f210b4468de8ff94169a0880646d63b5902ec89f503217a94e57"
         }
+      },
+      "release": {
+        "version": "0.55",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiDelay": {
@@ -155,7 +160,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDelay-windows.zip",
-          "sha256": "748862adf679fb286be7d68fca5c393c38c8a6b991cd749618cedeb783d4ac68"
+          "sha256": "2610de77db38b5ded078d9597891f02b79efda89ed99f5c68295a23fe2f7e5f9"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDelay-linux.zip",
@@ -163,9 +168,9 @@
         }
       },
       "release": {
-        "version": "0.85",
-        "date": "2026-11-09",
-        "notes": "Fixed a crash in FL Studio on Windows when deleting or replacing the plugin"
+        "version": "0.86",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiEqualizer": {
@@ -198,12 +203,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-windows.zip",
-          "sha256": "79d06bf8577bddc69cc30dc2fcd590a5de34e38cbf6663f7437d30aaa417a0d5"
+          "sha256": "7c1ef8c75c7f08426640e8bffa142b9d9891bbfdb890120f150277c9ea1ee416"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-linux.zip",
           "sha256": "3c9c970498317671cb95d45cbac9ac1ab04f23bb6d8c8ffa073b44a128203ef2"
         }
+      },
+      "release": {
+        "version": "0.117",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiWrite": {
@@ -236,7 +246,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWrite-windows.zip",
-          "sha256": "1e6792bf9e43a1ae6defa80f7c00566480dae52d4ad42568650bc40f3c1cf053"
+          "sha256": "795dc695dc31354cab9284844b1512b82ec41ae459330d201e0a12ea85059d1d"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWrite-linux.zip",
@@ -244,9 +254,9 @@
         }
       },
       "release": {
-        "version": "0.107",
-        "date": "2026-11-09",
-        "notes": "Fixed a crash in FL Studio on Windows when deleting or replacing the plugin"
+        "version": "0.111",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiClipper": {
@@ -279,12 +289,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiClipper-windows.zip",
-          "sha256": "976572418e33c337ca4768d22968ff2999ff8a7123faf3cd7dbe959313ec1eba"
+          "sha256": "bd9198744f95981a3458c6fb83a8271b153eb7f45c867e52e63c2bed4dfe890e"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiClipper-linux.zip",
           "sha256": "ac46aef0f825c02a006391149e0c487b4cad9f33e17c7b164f2959a356231ec0"
         }
+      },
+      "release": {
+        "version": "0.56",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiCrush": {
@@ -317,7 +332,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-windows.zip",
-          "sha256": "3928fa5d402adb8ea01e6c14349e07136e6a03e9fffee73f0341891b261a49d3"
+          "sha256": "57d6a92f4be60163345d549e7744fe9aca14c9347844437b9a35d0f888b558eb"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-linux.zip",
@@ -325,9 +340,9 @@
         }
       },
       "release": {
-        "version": "0.61",
-        "date": "2026-11-14",
-        "notes": "New: a bitcrusher that lowers the sample rate and bit depth, with a wavefolder, stereo widening and tone controls."
+        "version": "0.62",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiDoubler": {
@@ -360,12 +375,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDoubler-windows.zip",
-          "sha256": "82837031b7c8bcf69390039fac83cbb166186648257cfcf9323b846b229b54f4"
+          "sha256": "051c633fa8695a1552ba9560ad3bbb8cbe4297c9fdaa18eba610cb7bf6eefe2c"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDoubler-linux.zip",
           "sha256": "2e010d398bb36c60e8791f90dba7f16fb763a8d179abf30578861994fd38885a"
         }
+      },
+      "release": {
+        "version": "0.56",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiHaas": {
@@ -398,12 +418,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiHaas-windows.zip",
-          "sha256": "e7ea73eaa7bbb349006fba20e6d3fb0ce7baaa2e1e120f09cca619412c1645c0"
+          "sha256": "b9735fa6bb1160201005151d3491b1eccf69bb5f8d4c27f7597b5293ccc62742"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiHaas-linux.zip",
           "sha256": "7b57946dc0fc09aef7eb810baec7f9947e8cad85bd00b31dfb303d5f240647b9"
         }
+      },
+      "release": {
+        "version": "0.66",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiBite": {
@@ -436,12 +461,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiBite-windows.zip",
-          "sha256": "8e662e8b336fcee0452e102669e59f2758303a9b7be2b71e48bc3305c71bfd4c"
+          "sha256": "beff01555f4180794e040cd8cc64592b7f5e999d029e0c041832ac40c38f7bf4"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiBite-linux.zip",
           "sha256": "32f82e3b08ab77f0430f0978fffd6bcf2b363579308011866a674931b8ebfbf5"
         }
+      },
+      "release": {
+        "version": "0.47",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiShift": {
@@ -474,12 +504,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiShift-windows.zip",
-          "sha256": "2bcbaeeaa949754e6703caab2ff227632206f08d5dc616ff9037acd2a63aebf1"
+          "sha256": "fdc571efc415af95d82c914596c3ade052fc43e8f4ff7d7dd2f85f2e0e37652c"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiShift-linux.zip",
           "sha256": "653cd45b7703ba32aecd4171fd2ecad4d472bc53b605b08ce53b9dc6f107c1d5"
         }
+      },
+      "release": {
+        "version": "0.45",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiStop": {
@@ -512,7 +547,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiStop-windows.zip",
-          "sha256": "8166e38cd5ea1ba3a8ba9650c2eec84a2e24b588ddbad87dd651468cdcb830ff"
+          "sha256": "263ec6ae7d90c20a7b9a28ce33489b6ee83f51729611660b1d17c31244f8ff2f"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiStop-linux.zip",
@@ -520,9 +555,9 @@
         }
       },
       "release": {
-        "version": "0.60",
-        "date": "2026-11-09",
-        "notes": "Fixed a crash in FL Studio on Windows when deleting or replacing the plugin"
+        "version": "0.61",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiVolume": {
@@ -555,7 +590,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVolume-windows.zip",
-          "sha256": "0ea21937aab7cb752cb25afe03b8959db1abc94b13d88e2c2713454be5b3fe7e"
+          "sha256": "651aa566ebbb4256336e0769d62120f77f78bf23da4a4ca66c60528dc6558961"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVolume-linux.zip",
@@ -563,9 +598,9 @@
         }
       },
       "release": {
-        "version": "0.66",
-        "date": "2026-11-09",
-        "notes": "Fixed a crash in FL Studio on Windows when deleting or replacing the plugin"
+        "version": "0.67",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiFunction": {
@@ -598,7 +633,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiFunction-windows.zip",
-          "sha256": "348fb20ea399f0c9e067021722585f2f4926c8e530a2a757ebc7c0cd889dcbf3"
+          "sha256": "04846de718316c367d9e453ff17b1fddab08e10431a2fdcacddb7f8df8fc3024"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiFunction-linux.zip",
@@ -606,9 +641,9 @@
         }
       },
       "release": {
-        "version": "0.32",
-        "date": "2026-10-19",
-        "notes": "Undo / redo for curves: step back through dice rolls, presets and edits (buttons by the dice, or Cmd/Ctrl+Z)."
+        "version": "0.50",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiSpeech": {
@@ -641,12 +676,17 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiSpeech-windows.zip",
-          "sha256": "68f11f84223dbe8cab3b0f74354fc224dd607abf4c0cf0b05c2609a09677c34c"
+          "sha256": "348aabd1e177df64e13f2e2c9c0c994178b3b7fa16a466d137357d50674c90b7"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiSpeech-linux.zip",
           "sha256": "329a9613ddcb31416f38de635457601d6fb082458a49653b1c6732999755e7b6"
         }
+      },
+      "release": {
+        "version": "0.77",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiMetranome": {
@@ -679,7 +719,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiMetranome-windows.zip",
-          "sha256": "d7510e03285d737df30952761420c3a87c4231355a0c04880cd090b40b75f634"
+          "sha256": "c943d2236749999f0ca91d52ecf7d6deaf6d81813abba0e4a15a5b113bef01df"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiMetranome-linux.zip",
@@ -689,7 +729,12 @@
       "extraBundles": [
         "funniiMetranomeGEN"
       ],
-      "primaryBundle": "funniiMetranomeFX"
+      "primaryBundle": "funniiMetranomeFX",
+      "release": {
+        "version": "0.63",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+      }
     },
     "funniiWeb": {
       "displayName": "funniiWeb",
@@ -721,7 +766,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWeb-windows.zip",
-          "sha256": "fb0ad9105d7a199e3561e7befb9b7614538582535d1a9df8819db78720c869f5"
+          "sha256": "26084603a13da9bec8b08786abe1eded364bac8ff3250d698d7536b794899f4b"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWeb-linux.zip",
@@ -729,9 +774,9 @@
         }
       },
       "release": {
-        "version": "0.57",
-        "date": "2026-11-09",
-        "notes": "Fixed a crash in FL Studio on Windows when deleting or replacing the plugin"
+        "version": "0.58",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     },
     "funniiPitch": {
@@ -764,7 +809,7 @@
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiPitch-windows.zip",
-          "sha256": "26bab8b3a182520eb3e7b84395a87e6dd0c2dd9a90846d2b425dc8dad267ee2e"
+          "sha256": "fa2e9921e655a517fddfea3457574fd50076ef75b51f206fcc5845a7f02412ed"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiPitch-linux.zip",
@@ -776,16 +821,16 @@
       ],
       "primaryBundle": "funniiPitchFX",
       "release": {
-        "version": "0.54",
-        "date": "2026-10-19",
-        "notes": "New Detune knob (A4 = 420-460 Hz) to match tracks that aren't tuned to 440, and MIDI mode now plays your original take between notes by default."
+        "version": "0.74",
+        "date": "2026-12-06",
+        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
       }
     }
   },
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "48b5438259159525a5a12d12e6e9941356f8086636144b1468e4d0c2eba4c23d"
+      "sha256": "cac66a718e22f6c55621e7f4fa739fd2c5824b5c6c6b3b8eec389bd97b8e74d2"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",

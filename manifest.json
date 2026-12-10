@@ -27,21 +27,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-mac.zip",
-          "sha256": "14349e085ef907f80f3bd6c3857c3fc08a987b51d42c8f7251990e3a0ada3506"
+          "sha256": "f02ed305442be630e5cf77f8cc01ff5e049dca817a27d6a102688f6180c5de50"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-windows.zip",
-          "sha256": "7eaf215b0ff167cf9c7dbbb164af2d96c5c83dd29f28309a9e9ddf2333ca0eb2"
+          "sha256": "160fb8a2f028b4fc6391d46d767c53b46ad39c1b55a6e6081908e1de23daf60e"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-linux.zip",
-          "sha256": "861b046d661696299e593d5bc42411416d8e78ca7b2ab1cb7712ddda26bb86e2"
+          "sha256": "976288e847fdae70f1be50f874f20f3c6a9cebd89065b8b20bd45495dad890c6"
         }
       },
       "release": {
-        "version": "0.117",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.125",
+        "date": "2026-12-09",
+        "notes": "About 7.5x less CPU with the exact same sound, so no more crackles at small buffer sizes"
       }
     },
     "funniiKey": {
@@ -830,15 +830,15 @@
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "cac66a718e22f6c55621e7f4fa739fd2c5824b5c6c6b3b8eec389bd97b8e74d2"
+      "sha256": "21119bcb66d1d05ae66b2753e4f31fd81d7440ecd7abee5018ffa444de4ba1d2"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",
-      "sha256": "88818dda982feb4beb3bd67e1b2a12923942c9a22ddfccc77a71b587a261bcbf"
+      "sha256": "602ce042425f9d7253cfa010d8b4f15a38244f2259207111645cec2a8fca8273"
     },
     "mac": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-mac.zip",
-      "sha256": "ff31fcc6b03918db2d0c09f89a5a2802fa8e1a0f81fea61982bf682fe8082299"
+      "sha256": "8d745e6cd4d4510a08240057e97a294d500864a7c4abc9b088e07e967bbc4a07"
     }
   }
 }

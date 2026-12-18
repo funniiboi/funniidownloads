@@ -42,7 +42,8 @@
         "version": "0.125",
         "date": "2026-12-09",
         "notes": "About 7.5x less CPU with the exact same sound, so no more crackles at small buffer sizes"
-      }
+      },
+      "stock": true
     },
     "funniiKey": {
       "displayName": "funniiKey",
@@ -85,7 +86,8 @@
         "version": "0.74",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiGlue": {
       "displayName": "funniiGlue",
@@ -128,7 +130,8 @@
         "version": "0.55",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiDelay": {
       "displayName": "funniiDelay",
@@ -171,7 +174,8 @@
         "version": "0.86",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiEqualizer": {
       "displayName": "funniiEqualizer",
@@ -199,22 +203,23 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-mac.zip",
-          "sha256": "a8d6a2da5b17ecba0cd0a0649d8370dbcf11d6b97b85c448ede907ac5a5def03"
+          "sha256": "c5502a5c6f7af4899f54b6b3a405beafdb97e6f9ce053dbcf4f4938320fd5941"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-windows.zip",
-          "sha256": "7c1ef8c75c7f08426640e8bffa142b9d9891bbfdb890120f150277c9ea1ee416"
+          "sha256": "37b502146058c11f05355050ca24f8618ea65db5d1c37ca3576c4bc428b90f91"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-linux.zip",
-          "sha256": "3c9c970498317671cb95d45cbac9ac1ab04f23bb6d8c8ffa073b44a128203ef2"
+          "sha256": "a274471900575d1c4bde78e0fcb2d89d468d535ba91f9a47ad857853131c344c"
         }
       },
       "release": {
-        "version": "0.117",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+        "version": "0.124",
+        "date": "2026-12-18",
+        "notes": "New Output knob: the level after Mix, -30 to +30 dB"
+      },
+      "stock": true
     },
     "funniiWrite": {
       "displayName": "funniiWrite",
@@ -257,7 +262,8 @@
         "version": "0.111",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": false
     },
     "funniiClipper": {
       "displayName": "funniiClipper",
@@ -300,7 +306,8 @@
         "version": "0.56",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiCrush": {
       "displayName": "funniiCrush",
@@ -343,7 +350,8 @@
         "version": "0.62",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiDoubler": {
       "displayName": "funniiDoubler",
@@ -386,7 +394,8 @@
         "version": "0.56",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiHaas": {
       "displayName": "funniiHaas",
@@ -429,7 +438,8 @@
         "version": "0.66",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiBite": {
       "displayName": "funniiBite",
@@ -472,7 +482,8 @@
         "version": "0.47",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiShift": {
       "displayName": "funniiShift",
@@ -515,7 +526,8 @@
         "version": "0.45",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiStop": {
       "displayName": "funniiStop",
@@ -558,7 +570,8 @@
         "version": "0.61",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiVolume": {
       "displayName": "funniiVolume",
@@ -601,7 +614,8 @@
         "version": "0.67",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiFunction": {
       "displayName": "funniiFunction",
@@ -644,7 +658,8 @@
         "version": "0.50",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiSpeech": {
       "displayName": "funniiSpeech",
@@ -687,7 +702,8 @@
         "version": "0.77",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiMetranome": {
       "displayName": "funniiMetranome",
@@ -734,7 +750,8 @@
         "version": "0.63",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": false
     },
     "funniiWeb": {
       "displayName": "funniiWeb",
@@ -777,7 +794,8 @@
         "version": "0.58",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     },
     "funniiPitch": {
       "displayName": "funniiPitch",
@@ -824,21 +842,22 @@
         "version": "0.74",
         "date": "2026-12-06",
         "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
-      }
+      },
+      "stock": true
     }
   },
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "21119bcb66d1d05ae66b2753e4f31fd81d7440ecd7abee5018ffa444de4ba1d2"
+      "sha256": "69f47e917f8192ccb2dfb610197ece128622b53ac705a2e04c3f17f796312c0d"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",
-      "sha256": "602ce042425f9d7253cfa010d8b4f15a38244f2259207111645cec2a8fca8273"
+      "sha256": "0f31ff369aaa7785629f42ee75c3e7c5607887b640149282e8f7a7b53e3f0b5e"
     },
     "mac": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-mac.zip",
-      "sha256": "8d745e6cd4d4510a08240057e97a294d500864a7c4abc9b088e07e967bbc4a07"
+      "sha256": "83ba5a26264f346032836be29acb994af568ac4ab72d9bb2a8cf66bce9505275"
     }
   }
 }

@@ -27,21 +27,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-mac.zip",
-          "sha256": "f02ed305442be630e5cf77f8cc01ff5e049dca817a27d6a102688f6180c5de50"
+          "sha256": "3ea8b7e5bd85bc3d97a43978871df7920b7a76a8394f746ddcf08acbfa42b1a1"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-windows.zip",
-          "sha256": "160fb8a2f028b4fc6391d46d767c53b46ad39c1b55a6e6081908e1de23daf60e"
+          "sha256": "4cb448f8192399b59f9ca0f6f9019102928ea562df2f6e76811ed411da54e6a4"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiTune-linux.zip",
-          "sha256": "976288e847fdae70f1be50f874f20f3c6a9cebd89065b8b20bd45495dad890c6"
+          "sha256": "8c8ce732a5b395fe871ce934114ec457001a38c817c413e43b9ce7b395c68e73"
         }
       },
       "release": {
-        "version": "0.125",
-        "date": "2026-12-09",
-        "notes": "About 7.5x less CPU with the exact same sound, so no more crackles at small buffer sizes"
+        "version": "0.131",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -71,21 +71,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiKey-mac.zip",
-          "sha256": "7a77875bfcfd159eef6cdcb5209170628180828da178dbd9516c59e5c936a740"
+          "sha256": "64d05f6b1ed8a592c8a69e3112be5be2bf81c6505613eba8734b95ea3361f8b4"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiKey-windows.zip",
-          "sha256": "5960f505ed5b2ae73d625ec0eb1414d891bf24ca2d75f45e3fd618ff606bfb0e"
+          "sha256": "aa34f23683e5c2902c7db20f77b11368b79f01c33571404daa013c6a89caf08d"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiKey-linux.zip",
-          "sha256": "059e091c4be82807cdd0cfac41fe3fefdd6841626a01b6dc81c3c5d48d817f24"
+          "sha256": "b15f43156576e6dfe75423e5bf9f63dfeebcb7f7ee84c4dcc7b818e9a8bc1d77"
         }
       },
       "release": {
-        "version": "0.74",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.86",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -115,21 +115,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiGlue-mac.zip",
-          "sha256": "6954d40c113bb0d4418874396211353c77529b5d6da8913f60864f922b125701"
+          "sha256": "832ed85b73d682d54016c512763996f494aade901c3272ef5f5cedc469564cb4"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiGlue-windows.zip",
-          "sha256": "56010b6b77b6b411af07d5cdf4ece7f3b9708752ef3fd7d0daed475e066d9104"
+          "sha256": "90aaa9f4072303c067ec72cf1885a0cd07cb137d9e745176ca721b0a0574d7b0"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiGlue-linux.zip",
-          "sha256": "eeb0c2b21746f210b4468de8ff94169a0880646d63b5902ec89f503217a94e57"
+          "sha256": "8fe69434753b640b643389e1ac0583e7fc889faa1487e0448b9bae181e46474e"
         }
       },
       "release": {
-        "version": "0.55",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.65",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -159,21 +159,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDelay-mac.zip",
-          "sha256": "53e8f456d032b189963efeeea3aa861a55f071d86e45d555545e9b86e0807cb0"
+          "sha256": "024eb0570c3f3138342f6f5928e4ad829862aa4a92ab4883ebbc9b3cd899fce4"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDelay-windows.zip",
-          "sha256": "2610de77db38b5ded078d9597891f02b79efda89ed99f5c68295a23fe2f7e5f9"
+          "sha256": "e7da807af5466e414d01406e91edf6efd3a6681ce702e0c840817ebb8ec18888"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDelay-linux.zip",
-          "sha256": "181e9a712d8d7cee92c8822eabe770794a5f8742196632aecbcf4c96b5514b38"
+          "sha256": "5a8b061cf08c4a81863ddfd67992754b45c9e44a2d149beda15372dcdf0989cb"
         }
       },
       "release": {
-        "version": "0.86",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.96",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -203,21 +203,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-mac.zip",
-          "sha256": "c5502a5c6f7af4899f54b6b3a405beafdb97e6f9ce053dbcf4f4938320fd5941"
+          "sha256": "5663463735f4ecc9c3b0f1bc2b9995abc12a8b9584dfb98520012034b908ad0d"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-windows.zip",
-          "sha256": "37b502146058c11f05355050ca24f8618ea65db5d1c37ca3576c4bc428b90f91"
+          "sha256": "5f51a89dcc0ec2a6ad3738837306f22018d723d97838db9d65b4a20db241f681"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-linux.zip",
-          "sha256": "a274471900575d1c4bde78e0fcb2d89d468d535ba91f9a47ad857853131c344c"
+          "sha256": "e9a9ed85c6d977d5b3dbde65991255c913e3f9dee99c5a282d968f181fd95bde"
         }
       },
       "release": {
-        "version": "0.124",
-        "date": "2026-12-18",
-        "notes": "New Output knob: the level after Mix, -30 to +30 dB"
+        "version": "0.129",
+        "date": "2026-12-22",
+        "notes": "Fixed the info button: it opens the info page again instead of blocking every click. Also has the performance fixes, mainly for Windows."
       },
       "stock": true
     },
@@ -247,21 +247,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWrite-mac.zip",
-          "sha256": "fa06c2b97db681226fd53974d65e45995c503e1633cb4dfa0e465f23687b0aef"
+          "sha256": "2738802a097d570c6b2b9dc19cadf701427b46cee2f584c130dea44472bfa5b0"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWrite-windows.zip",
-          "sha256": "795dc695dc31354cab9284844b1512b82ec41ae459330d201e0a12ea85059d1d"
+          "sha256": "c017c271eb54af66e660bbf1840fdf91a792a8b5207851fdd128892c2167be36"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWrite-linux.zip",
-          "sha256": "2eff11e69c2f02dc1e990e12f1d1bcf2808c137175d6951a9d895c9243ffc462"
+          "sha256": "a8a1d5823799492780ddb77950587312c3ea9b34dcfbefb8375c8be8a766d08f"
         }
       },
       "release": {
-        "version": "0.111",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.121",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": false
     },
@@ -291,21 +291,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiClipper-mac.zip",
-          "sha256": "252245b172a4b6b806beb3ec4ec5a259bb958bb0b9e73b023ec52d34d9d87842"
+          "sha256": "98b574632eded1c1294c23102fe3319335c463552b278c07c1aed7b2c91528a7"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiClipper-windows.zip",
-          "sha256": "bd9198744f95981a3458c6fb83a8271b153eb7f45c867e52e63c2bed4dfe890e"
+          "sha256": "4a7b9aeb0da0aa0ede58e9476f22d1b83a940acc713bfeabd13938f6b6560abd"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiClipper-linux.zip",
-          "sha256": "ac46aef0f825c02a006391149e0c487b4cad9f33e17c7b164f2959a356231ec0"
+          "sha256": "e1bb28a0db3721f87a97ff003661329b6666c4ce5aae7cb90dd878438b5fcfb7"
         }
       },
       "release": {
-        "version": "0.56",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.66",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -335,21 +335,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-mac.zip",
-          "sha256": "06a61b2e80449253475f3d5a4d2db31f791aa45fa12a7391314bd8aa0fe7f8e2"
+          "sha256": "5f71dcd2c817f7b800fd2e46d4af149e8b0a45c65c01785269738b5172448819"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-windows.zip",
-          "sha256": "57d6a92f4be60163345d549e7744fe9aca14c9347844437b9a35d0f888b558eb"
+          "sha256": "849fcdaf7c08a2a472877991439c6b943ffd89e13ac0fbd0eb1fc6fc09f061a1"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCrush-linux.zip",
-          "sha256": "453b46fbc75dc1bc885b16da97acfa37aa8a76ad15990990482da0c77280c115"
+          "sha256": "aa1a4b9d2d76bf5ec100fcc811137517d174900a8b70de54a2a5cbdb4881e0a8"
         }
       },
       "release": {
-        "version": "0.62",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.72",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -379,21 +379,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDoubler-mac.zip",
-          "sha256": "6381cfa5efad82a9713a3440bf25d2f7c25f0658b024eae18cdfae5df93c25a4"
+          "sha256": "7f4cd0c7f8663ab8a89024d9b74db253851216e2bbf29e90e7e1a50f01fb2137"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDoubler-windows.zip",
-          "sha256": "051c633fa8695a1552ba9560ad3bbb8cbe4297c9fdaa18eba610cb7bf6eefe2c"
+          "sha256": "55ace54ff3fa340fb0d5f1070d8f465e3871c4e6a36b42cc0d43e48cfb31cdf8"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiDoubler-linux.zip",
-          "sha256": "2e010d398bb36c60e8791f90dba7f16fb763a8d179abf30578861994fd38885a"
+          "sha256": "c88ae981e06c59b0bec2d6f36cec6cf58671185fd0ac3f295c3fe6ef1b638b2a"
         }
       },
       "release": {
-        "version": "0.56",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.66",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -423,21 +423,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiHaas-mac.zip",
-          "sha256": "e3e4e5b8588a5bcea01d0377fbca0fad4f43b31a969b88440d8694ca8c45f5d0"
+          "sha256": "316f2315fbdc50446d15d9743bfbcd59f729df1769e6e5dba2133710de9ec3b7"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiHaas-windows.zip",
-          "sha256": "b9735fa6bb1160201005151d3491b1eccf69bb5f8d4c27f7597b5293ccc62742"
+          "sha256": "25a332b4d702f6be8eb91d80de5e4a252a77db787e70f5584b0a94f3a0efd06b"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiHaas-linux.zip",
-          "sha256": "7b57946dc0fc09aef7eb810baec7f9947e8cad85bd00b31dfb303d5f240647b9"
+          "sha256": "c5d62dfb0ec4bebfb092b91f0a5316cb0b814a25149fc51a594982ef57d23ed8"
         }
       },
       "release": {
-        "version": "0.66",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.76",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -467,21 +467,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiBite-mac.zip",
-          "sha256": "dd3f26b1fbed5d6cba1892225d05c38b95f127b8c41ed07b190aadc16296152b"
+          "sha256": "688e04eb5ae9f9d878a0d0ef67181ef5754d12a890af9845a44111924a3b7f73"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiBite-windows.zip",
-          "sha256": "beff01555f4180794e040cd8cc64592b7f5e999d029e0c041832ac40c38f7bf4"
+          "sha256": "f2a240ce407f707d3e0365a02221f7a6af020cca305d27bdb6979ccbb8e60e1a"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiBite-linux.zip",
-          "sha256": "32f82e3b08ab77f0430f0978fffd6bcf2b363579308011866a674931b8ebfbf5"
+          "sha256": "e4fb1afb4b43f7fa442f00771360076cadca6e3c8b9dfdccbefbd89c88a9763b"
         }
       },
       "release": {
-        "version": "0.47",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.57",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -511,21 +511,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiShift-mac.zip",
-          "sha256": "63bc417ceb22273dd2e7ccd72d83e2a8e3fb364a59082f9efa75bfeb0bb3cbbf"
+          "sha256": "e8419405fc38e8329c199cd9dee229e127b5be5e491e268260e2b3eb29444317"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiShift-windows.zip",
-          "sha256": "fdc571efc415af95d82c914596c3ade052fc43e8f4ff7d7dd2f85f2e0e37652c"
+          "sha256": "6888b90b8d16dc9ef14e7911498eac11329d659198155e16d5a6ab77578e9550"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiShift-linux.zip",
-          "sha256": "653cd45b7703ba32aecd4171fd2ecad4d472bc53b605b08ce53b9dc6f107c1d5"
+          "sha256": "74e49f962e3360dea4b8a0c5def452d1e3da0d4773751ee416f4f0372a01a713"
         }
       },
       "release": {
-        "version": "0.45",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.55",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -555,21 +555,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiStop-mac.zip",
-          "sha256": "3f0c4355e7fc6200848898c925a2b358e374a6b51b6e8ec5bb5fec214fef5592"
+          "sha256": "ed3236373293ceb535437a9ef3f85dfa4a47309baf1692ab42a1ef57891c7bef"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiStop-windows.zip",
-          "sha256": "263ec6ae7d90c20a7b9a28ce33489b6ee83f51729611660b1d17c31244f8ff2f"
+          "sha256": "8f237bd1357b8d64421d5a88361d75571602c07b54048ee71b4104f9bda895c3"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiStop-linux.zip",
-          "sha256": "f58db169a421f3bce34c238c0fcfcd705b73ffce6351bd5e996ef03a5c30198e"
+          "sha256": "6cb210ba433f6795c7a679c85c4bab25ed3b8065c0c7447b130ac11ab8d57668"
         }
       },
       "release": {
-        "version": "0.61",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.71",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -599,21 +599,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVolume-mac.zip",
-          "sha256": "4919b3f046716da925cade95e9247f3a69cb21acca787d72e9d8cdacfd66fc60"
+          "sha256": "575f5d73e79ca6c8a15b17197fbb63e2528b516caea18cfa23a7c850c09df600"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVolume-windows.zip",
-          "sha256": "651aa566ebbb4256336e0769d62120f77f78bf23da4a4ca66c60528dc6558961"
+          "sha256": "643c7600ed1361c4864ee0e6f85bd1a43de9855da3259a3e779577d1a03738ac"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVolume-linux.zip",
-          "sha256": "8779fada492d3593445764076ed2349389743009621a0e19b8001e8d64f61a75"
+          "sha256": "ab2b167b2b753f044f9c24e56fbbed68e364c181e3450e22befe5d614d100bf8"
         }
       },
       "release": {
-        "version": "0.67",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.77",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -643,21 +643,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiFunction-mac.zip",
-          "sha256": "6547847d44e1be142300d06639de0946fe8742a905622add2ee27abd36100fa7"
+          "sha256": "edcbcfdd77ce756d11ce566369c9bb07eb80c5bfef14c64167594825e384464f"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiFunction-windows.zip",
-          "sha256": "04846de718316c367d9e453ff17b1fddab08e10431a2fdcacddb7f8df8fc3024"
+          "sha256": "ecb3218a089dbd9e9d7da57ac895ae6d73df6055053317e80e2f73e94ad44698"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiFunction-linux.zip",
-          "sha256": "3d30318661fcc35559d1f4e5dc17b7a83ad3d3884c3d82171f4ac8fc65aecc5e"
+          "sha256": "6e407e9c3b4f0cd14e27ae5ce3537a7460ae9e88bc9f79e78c1daebf3f849212"
         }
       },
       "release": {
-        "version": "0.50",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.60",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -687,21 +687,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiSpeech-mac.zip",
-          "sha256": "f5a426e376b601613826a1e1be6d9e2cea49573502f3c90904eac8dc3ba8e8b9"
+          "sha256": "deb347ec7329af7b68ccdcda314c53046e0ccd15d688534dcbb5af528eb67d65"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiSpeech-windows.zip",
-          "sha256": "348aabd1e177df64e13f2e2c9c0c994178b3b7fa16a466d137357d50674c90b7"
+          "sha256": "dd35eb5479afa27080752b78ba84c8fa8af790639a340da17b1dc90034e57247"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiSpeech-linux.zip",
-          "sha256": "329a9613ddcb31416f38de635457601d6fb082458a49653b1c6732999755e7b6"
+          "sha256": "f525946781b6382d1284975db7fbf2d5d4aa7596aeaed79f7437efe5bc8b75a8"
         }
       },
       "release": {
-        "version": "0.77",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.87",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -731,15 +731,15 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiMetranome-mac.zip",
-          "sha256": "6a6523944482be695467dc7be40f0c38bc5ea458a5a1696cde7c4422b9a963d4"
+          "sha256": "e7758931e7060957b1072ce11d4bfe0b0d4e89c6241ad2707f3b6276d07f3b2e"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiMetranome-windows.zip",
-          "sha256": "c943d2236749999f0ca91d52ecf7d6deaf6d81813abba0e4a15a5b113bef01df"
+          "sha256": "657baaca5c260d2be83668017ac35af35c69eb451f3733956e3247df844bdf48"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiMetranome-linux.zip",
-          "sha256": "dc579bc2b189dfb7ac89656dc5b072edcf21f29d92058786042206ba951500d4"
+          "sha256": "8e7e1c20d86293293c389a2dde9d3707fa0a0992a60f898b64c82dcd53d27ad6"
         }
       },
       "extraBundles": [
@@ -747,9 +747,9 @@
       ],
       "primaryBundle": "funniiMetranomeFX",
       "release": {
-        "version": "0.63",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.73",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": false
     },
@@ -779,21 +779,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWeb-mac.zip",
-          "sha256": "f9edbdfe755345ce0217476690cb9a2d1fa1f4c0a83c5e0f005441880cabc7e6"
+          "sha256": "062c3ecb704f590a4e3c60b3dc1c05ceafa4007b287bd8a241774e1374245536"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWeb-windows.zip",
-          "sha256": "26084603a13da9bec8b08786abe1eded364bac8ff3250d698d7536b794899f4b"
+          "sha256": "650400fcb0fbec36b012c19524b0185fdc0b8a0db90d57614ee2da40497772b8"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiWeb-linux.zip",
-          "sha256": "6f3e9b5d7b539e7ceb0edd57dcf7afaec12c63aacafaf211aa6a8d8e2fef25aa"
+          "sha256": "51bf77d7eaa06f5955d222f455d54b6fcfea9474c0d9dd33e81f675c137d1541"
         }
       },
       "release": {
-        "version": "0.58",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.68",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     },
@@ -823,15 +823,15 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiPitch-mac.zip",
-          "sha256": "92d02c45f1d5d48a60c92502af0f8dad8926f131bbd108e08237da596569119f"
+          "sha256": "2b2d5c56f171bc0044db21c1069af2bb84dfd85fdd50429cfb337dbfd71360e2"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiPitch-windows.zip",
-          "sha256": "fa2e9921e655a517fddfea3457574fd50076ef75b51f206fcc5845a7f02412ed"
+          "sha256": "f8cc6c8b14f6e0699f73d9c8da10904c1aa4ceaa579864f6dddda54552885246"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiPitch-linux.zip",
-          "sha256": "7f9c2a60122771bb2755e9f6e43f7632e8f2e255abfa8002f915555ea93b1525"
+          "sha256": "8ba8b1ce049f0407e8064e3a61aa678a8ab24c3e929507519c177d274187eb6a"
         }
       },
       "extraBundles": [
@@ -839,9 +839,9 @@
       ],
       "primaryBundle": "funniiPitchFX",
       "release": {
-        "version": "0.74",
-        "date": "2026-12-06",
-        "notes": "Windows version: fixes the blank window and the crash on close when running under Wine (FL Studio on Linux)."
+        "version": "0.84",
+        "date": "2026-12-22",
+        "notes": "Performance fixes, mainly for Windows: changing the accent colour, switching between Dark and Light, and moving glows are smoother."
       },
       "stock": true
     }
@@ -849,15 +849,15 @@
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "69f47e917f8192ccb2dfb610197ece128622b53ac705a2e04c3f17f796312c0d"
+      "sha256": "ba0ff9a68a9336df927e1770c5d38aff5f3d5cdcfa5a36792187b88141e08dbc"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",
-      "sha256": "0f31ff369aaa7785629f42ee75c3e7c5607887b640149282e8f7a7b53e3f0b5e"
+      "sha256": "887936dbbfb9437ac38fa890797d1cf124363c00b99f4088a06e38e312a1191c"
     },
     "mac": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-mac.zip",
-      "sha256": "83ba5a26264f346032836be29acb994af568ac4ab72d9bb2a8cf66bce9505275"
+      "sha256": "ab9cad6bdba3941540706a3a6e9a1476bdfe2b19bc07ca6c2039288a435f9f51"
     }
   }
 }

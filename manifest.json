@@ -131,7 +131,8 @@
         "date": "2026-12-27",
         "notes": "A luscious reverb. Big, smooth, gorgeous tails that you shape by dragging dots right on the display. Five modes (Room, Plate, Hall, Bloom, Haze), Warm and Grainy colours, shimmer, Duck, tempo sync, and a Freeze that holds until you let go."
       },
-      "stock": false
+      "stock": true,
+      "dawName": "Reverb"
     },
     "funniiGlue": {
       "displayName": "funniiGlue",

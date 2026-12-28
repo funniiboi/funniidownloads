@@ -115,21 +115,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVerb-mac.zip",
-          "sha256": "ecf8aa4c60177b4f6bf9916e5148755f210583cbe6273e9e146e7179b9070ce5"
+          "sha256": "bb62de129d083c8fb2da8d9bbfa89a849fe98328902ca536a076f1fa8be0adbd"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVerb-windows.zip",
-          "sha256": "bfe366c0ce4808241b1d13256f056aad3de471803984c758c04dc1dcb6012229"
+          "sha256": "df9d0d627a6b0d23be7ec09390db1803d8e7c4600d6a3f5dcd6e96a36e6f65c7"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVerb-linux.zip",
-          "sha256": "0c9ec642a03b7389688f3d913d417770769e8118ebc9ee90abc11aa41edef587"
+          "sha256": "2e7465575e061da83f7752c7551704395976b79cea2c748bb3796daa1b4f846e"
         }
       },
       "release": {
-        "version": "0.77",
+        "version": "0.78",
         "date": "2026-12-27",
-        "notes": "A luscious reverb. Big, smooth, gorgeous tails that you shape by dragging dots right on the display. Five modes (Room, Plate, Hall, Bloom, Haze), Warm and Grainy colours, shimmer, Duck, tempo sync, and a Freeze that holds until you let go."
+        "notes": "New Send knob, like in funniiDelay: automate it to throw just the words you want into the reverb. The dry sound and tails already ringing aren't touched."
       },
       "stock": true,
       "dawName": "Reverb"
@@ -894,15 +894,15 @@
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "f7906339b78cf90fa7d7f1c834a59f5ae893361bf71c88b168357b62b32a14a2"
+      "sha256": "88c737d10e82c251bc742337517da8bf3d727d01dc43f476df4c91fba099039d"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",
-      "sha256": "f4121901b8b221a26442010b3ef4344f94a7633aa9ecb1c03d40ec92e1b9f5e6"
+      "sha256": "d8490c425bcf77d95d6d0d18da00cd9b4f8f04e6b05e299a758488e2c2fb5eb1"
     },
     "mac": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-mac.zip",
-      "sha256": "94c911ea54ffca3f9526568269b57ee142dbac6328907b8234ebb7ffc144e982"
+      "sha256": "d97d0a4c4ab6680a6d9ae9b8acb2929456cb8e5ac1a17317c8b419d0b77ed2a5"
     }
   }
 }

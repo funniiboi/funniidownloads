@@ -89,6 +89,50 @@
       },
       "stock": true
     },
+    "funniiVerb": {
+      "displayName": "funniiVerb",
+      "description": "Algorithmic Reverb with Shimmer and Freeze",
+      "category": "Release",
+      "formats": {
+        "mac": [
+          "vst3",
+          "au",
+          "clap",
+          "standalone"
+        ],
+        "windows": [
+          "vst3",
+          "clap",
+          "standalone"
+        ],
+        "linux": [
+          "vst3",
+          "clap",
+          "standalone"
+        ]
+      },
+      "preview": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVerb.png",
+      "content": {
+        "mac": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVerb-mac.zip",
+          "sha256": "ecf8aa4c60177b4f6bf9916e5148755f210583cbe6273e9e146e7179b9070ce5"
+        },
+        "windows": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVerb-windows.zip",
+          "sha256": "bfe366c0ce4808241b1d13256f056aad3de471803984c758c04dc1dcb6012229"
+        },
+        "linux": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiVerb-linux.zip",
+          "sha256": "0c9ec642a03b7389688f3d913d417770769e8118ebc9ee90abc11aa41edef587"
+        }
+      },
+      "release": {
+        "version": "0.77",
+        "date": "2026-12-27",
+        "notes": "A luscious reverb. Big, smooth, gorgeous tails that you shape by dragging dots right on the display. Five modes (Room, Plate, Hall, Bloom, Haze), Warm and Grainy colours, shimmer, Duck, tempo sync, and a Freeze that holds until you let go."
+      },
+      "stock": false
+    },
     "funniiGlue": {
       "displayName": "funniiGlue",
       "description": "Multiband OTT-Style Compressor",
@@ -849,15 +893,15 @@
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "ba0ff9a68a9336df927e1770c5d38aff5f3d5cdcfa5a36792187b88141e08dbc"
+      "sha256": "f7906339b78cf90fa7d7f1c834a59f5ae893361bf71c88b168357b62b32a14a2"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",
-      "sha256": "887936dbbfb9437ac38fa890797d1cf124363c00b99f4088a06e38e312a1191c"
+      "sha256": "f4121901b8b221a26442010b3ef4344f94a7633aa9ecb1c03d40ec92e1b9f5e6"
     },
     "mac": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-mac.zip",
-      "sha256": "ab9cad6bdba3941540706a3a6e9a1476bdfe2b19bc07ca6c2039288a435f9f51"
+      "sha256": "94c911ea54ffca3f9526568269b57ee142dbac6328907b8234ebb7ffc144e982"
     }
   }
 }

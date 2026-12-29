@@ -248,21 +248,21 @@
       "content": {
         "mac": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-mac.zip",
-          "sha256": "5663463735f4ecc9c3b0f1bc2b9995abc12a8b9584dfb98520012034b908ad0d"
+          "sha256": "e078d0c17340c272d34a6a2883f74a3879ccf4e7d3b3d8a919a9811abeaed9e2"
         },
         "windows": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-windows.zip",
-          "sha256": "5f51a89dcc0ec2a6ad3738837306f22018d723d97838db9d65b4a20db241f681"
+          "sha256": "be88352137c4d42917902aa167550b996105dd707b606a5c53bc8f0b79ff59e9"
         },
         "linux": {
           "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiEqualizer-linux.zip",
-          "sha256": "e9a9ed85c6d977d5b3dbde65991255c913e3f9dee99c5a282d968f181fd95bde"
+          "sha256": "9763558ab58772e68020da3cc267ec350fa3ce619c766a21ffaf2b14d9b3a607"
         }
       },
       "release": {
-        "version": "0.129",
-        "date": "2026-12-22",
-        "notes": "Fixed the info button: it opens the info page again instead of blocking every click. Also has the performance fixes, mainly for Windows."
+        "version": "0.141",
+        "date": "2026-12-28",
+        "notes": "New, more accurate spectrum display, automatic zoom and an output meter; the sound is unchanged"
       },
       "stock": true
     },
@@ -842,6 +842,50 @@
       },
       "stock": true
     },
+    "funniiCart": {
+      "displayName": "funniiCart",
+      "description": "SoundFont Player",
+      "category": "Release",
+      "formats": {
+        "mac": [
+          "vst3",
+          "au",
+          "clap",
+          "standalone"
+        ],
+        "windows": [
+          "vst3",
+          "clap",
+          "standalone"
+        ],
+        "linux": [
+          "vst3",
+          "clap",
+          "standalone"
+        ]
+      },
+      "preview": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCart.png",
+      "content": {
+        "mac": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCart-mac.zip",
+          "sha256": "720ae3a41f413e66e1167e74ee4f1aea76ba7a2a9d37aa496807ebcaa8c0cf55"
+        },
+        "windows": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCart-windows.zip",
+          "sha256": "e829a088ce8cde14700552b4ce633464d025363ad4ee1bb87cacfe1cdfa7a8c0"
+        },
+        "linux": {
+          "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/funniiCart-linux.zip",
+          "sha256": "597e290c75445bbb36ff2541ef966f7b5085cbcd78ff9b34493d764e83d4cabf"
+        }
+      },
+      "release": {
+        "version": "0.54",
+        "date": "2026-12-28",
+        "notes": "New plugin: a SoundFont player for SF2 and SF3 files, with up to 16 parts, draggable envelope, filter and vibrato, custom tunings and MPE"
+      },
+      "stock": false
+    },
     "funniiPitch": {
       "displayName": "funniiPitch",
       "description": "Note-by-Note Pitch and Timing Editor (Effect and Instrument)",
@@ -894,15 +938,15 @@
   "downloadAll": {
     "windows": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-windows.zip",
-      "sha256": "88c737d10e82c251bc742337517da8bf3d727d01dc43f476df4c91fba099039d"
+      "sha256": "6b86a6a3828092e8b81330beae3031228de98a082318b86dd226db4821f8c46c"
     },
     "linux": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-linux.zip",
-      "sha256": "d8490c425bcf77d95d6d0d18da00cd9b4f8f04e6b05e299a758488e2c2fb5eb1"
+      "sha256": "8b746e462b7d9e6a1958e9c33c44bf1ca69ac68fcb541888303d674a89beecd8"
     },
     "mac": {
       "url": "https://github.com/funniiboi/funniidownloads/releases/latest/download/AllPlugins-mac.zip",
-      "sha256": "d97d0a4c4ab6680a6d9ae9b8acb2929456cb8e5ac1a17317c8b419d0b77ed2a5"
+      "sha256": "7d0a8c1a82a22a83be03912f505f5997c051de8d55c6fc056127513ef0780ffd"
     }
   }
 }

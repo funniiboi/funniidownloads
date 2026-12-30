@@ -884,7 +884,7 @@
         "date": "2026-12-28",
         "notes": "New plugin: a SoundFont player for SF2 and SF3 files, with up to 16 parts, draggable envelope, filter and vibrato, custom tunings and MPE"
       },
-      "stock": false
+      "stock": true
     },
     "funniiPitch": {
       "displayName": "funniiPitch",
